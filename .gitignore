@@ -1,0 +1,16 @@
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.idea/
+.build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+.DS_Store
+Thumbs.db
+secrets.h
+credentials.h
